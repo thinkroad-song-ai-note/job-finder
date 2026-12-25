@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0F766E">
+<title>개인정보처리방침 · 우리동네 일자리 찾기</title>
+<style>
+  :root {
+    --paper: #EEF4F2; --card: #FFFFFF; --line: #CFDDD7; --ink: #14231F; --muted: #54665F;
+    --teal: #0F766E; --teal-dark: #0B5A55; --teal-soft: #D9ECE5; --coral: #E85D3D; --amber: #F2A81D; --amber-soft: #FFF3D9;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: linear-gradient(180deg, #CDE7E1 0%, var(--paper) 260px) no-repeat, var(--paper);
+    color: var(--ink); line-height: 1.72; font-size: 16px;
+    font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', system-ui, sans-serif;
+    word-break: keep-all; overflow-wrap: anywhere;
+  }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 28px 18px 56px; }
+  header.hero {
+    background: linear-gradient(135deg, #0F766E 0%, #0B4F4A 100%);
+    color: #fff; border-radius: 24px; padding: 28px 24px 26px; box-shadow: 0 10px 28px rgba(11, 79, 74, 0.22);
+  }
+  .hero .kicker { display: inline-flex; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 700; letter-spacing: .02em;
+    background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.28); border-radius: 999px; padding: 4px 12px; }
+  .hero .kicker .pin { width: 9px; height: 9px; border-radius: 50% 50% 50% 0; background: #FFC65C; transform: rotate(-45deg); }
+  h1 { margin: 14px 0 6px; font-size: 30px; line-height: 1.25; letter-spacing: -.02em; font-weight: 800; }
+  .hero p { margin: 0; color: #D6F0EC; font-size: 15px; }
+  .meta { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13.5px; color: #C3E7E1; }
+  main { margin-top: 18px; }
+  section.card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 20px 20px 18px; margin-top: 14px;
+    box-shadow: 0 2px 8px rgba(15, 60, 55, 0.05);
+  }
+  h2 { margin: 0 0 10px; font-size: 20px; line-height: 1.35; letter-spacing: -.01em; color: var(--teal); display: flex; align-items: center; gap: 9px; }
+  h2 .num {
+    flex: 0 0 auto; display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 9px;
+    background: var(--teal-soft); color: var(--teal-dark); font-size: 14px; font-weight: 800;
+  }
+  p { margin: 8px 0; }
+  ul { margin: 8px 0; padding-left: 20px; }
+  li { margin: 4px 0; }
+  strong { font-weight: 800; }
+  a { color: var(--teal-dark); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:hover { color: var(--coral); }
+  .lead { margin: 10px 0 0; }
+  .table-scroll { overflow-x: auto; margin: 10px -4px 4px; padding: 0 4px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14.5px; line-height: 1.6; }
+  th, td { border: 1px solid var(--line); padding: 9px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--teal-soft); color: var(--teal-dark); font-weight: 800; white-space: nowrap; }
+  td.k { white-space: nowrap; font-weight: 700; background: #F3FAF8; width: 34%; }
+  .note { background: var(--amber-soft); border: 1px solid #F3D79A; border-radius: 14px; padding: 12px 14px; margin: 12px 0 2px; font-size: 14.5px; }
+  .contact { display: inline-block; margin-top: 6px; font-size: 18px; font-weight: 800; color: var(--teal); }
+  footer { margin-top: 20px; text-align: center; color: var(--muted); font-size: 13px; line-height: 1.7; }
+  footer .brand { font-weight: 800; color: var(--teal); }
+  @media (max-width: 480px) {
+    .wrap { padding: 16px 12px 44px; }
+    header.hero { padding: 22px 18px 20px; border-radius: 20px; }
+    h1 { font-size: 26px; }
+    section.card { padding: 16px 14px 14px; border-radius: 18px; }
+    h2 { font-size: 18.5px; }
+    th, td { padding: 8px; font-size: 13.5px; }
+    td.k { white-space: normal; width: 36%; }
+  }
+  @media print {
+    body { background: #fff; }
+    header.hero { color: #000; background: #fff; border: 1px solid #ccc; box-shadow: none; }
+    header.hero p, .meta { color: #333; }
+    section.card { box-shadow: none; break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <span class="kicker"><span class="pin" aria-hidden="true"></span>우리동네 일자리 찾기 · Android 앱</span>
+    <h1>개인정보처리방침</h1>
+    <p>「우리동네 일자리 찾기」는 사는 지역과 나이대, 해 본 일로 지역 일자리와 공공일자리를 추천하는 일자리 찾기 앱입니다.</p>
+    <div class="meta">
+      <span>시행일 <strong>2026년 12월 26일</strong></span>
+      <span>최종 수정일 2026년 12월 26일</span>
+      <span>패키지명 <code>kr.songstay.jobfinder</code></span>
+    </div>
+  </header>
+
+  <main>
+    <section class="card" aria-labelledby="s1">
+      <h2 id="s1"><span class="num">1</span>한눈에 보기</h2>
+      <div class="table-scroll">
+        <table>
+          <tbody>
+            <tr><th scope="row">회원가입·로그인</th><td>없음. 계정을 만들지 않으며 이름·전화번호·이메일을 받지 않습니다.</td></tr>
+            <tr><th scope="row">개발자 서버·DB</th><td>없음. 개발자가 운영하는 저장 서버가 없습니다. 앱 화면은 GitHub Pages에 올려 둔 정적 웹페이지를 그대로 엽니다(Android TWA 방식).</td></tr>
+            <tr><th scope="row">입력한 조건·검색어</th><td><strong>기기에도 저장하지 않습니다.</strong> 고른 조건(지역·나이대·해 본 일 등)과 검색어는 화면에서 추천·검색에 쓰일 뿐, 앱을 닫으면 사라집니다. <code>localStorage</code>·<code>sessionStorage</code>·쿠키를 쓰지 않습니다.</td></tr>
+            <tr><th scope="row">위치 정보</th><td><strong>사용하지 않습니다.</strong> 위치 권한을 요청하지 않습니다.</td></tr>
+            <tr><th scope="row">광고·분석 도구</th><td><strong>없음.</strong> 광고 SDK, 이용 통계(분석) SDK, 추적, 제3자 판매를 하지 않습니다.</td></tr>
+            <tr><th scope="row">인앱 결제</th><td>없음. 앱의 모든 기능은 무료입니다.</td></tr>
+            <tr><th scope="row">외부 사이트 이동</th><td>사용자가 버튼을 누르면 그 사이트가 새 창(외부 브라우저/탭)으로 열립니다. 이때 <strong>검색어(지역·직종 등)가 그 사이트 주소에 담겨 전달</strong>됩니다. (3항)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="lead">이 방침은 앱이 어떤 정보를 어디로 보내고 어디에 저장하는지 실제 앱 동작 그대로 적습니다. 개발자는 <strong>송명종</strong>(Google Play 개발자명 <code>SongMJ</code>)이며, 문의는 <a href="mailto:thinkroadsong@gmail.com">thinkroadsong@gmail.com</a> 으로 받습니다.</p>
+    </section>
+
+    <section class="card" aria-labelledby="s2">
+      <h2 id="s2"><span class="num">2</span>앱 화면에서 쓰는 입력값 — 어디에도 저장하지 않습니다</h2>
+      <p>앱에서 사용자가 입력하거나 고르는 아래 값은 <strong>화면 안에서 추천 계산과 목록 필터에만 쓰이며, 기기 저장소나 개발자 서버 어디에도 저장·전송되지 않습니다.</strong></p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col">입력 항목</th><th scope="col">쓰임</th></tr></thead>
+          <tbody>
+            <tr><td class="k">시·도, 시·군·구, 출퇴근 거리</td><td>집 근처 일자리 추천과 검색어 만들기</td></tr>
+            <tr><td class="k">나이대, 사람을 만나는 일 선호</td><td>나이대에 맞는 일자리 종류 추천</td></tr>
+            <tr><td class="k">잘하는 일(능력), 자격증·면허</td><td>맞춤도 계산</td></tr>
+            <tr><td class="k">근무 형태, 주당 일수, 하루 근무 시간</td><td>맞춤도 계산</td></tr>
+            <tr><td class="k">몸 쓰는 정도, 컴퓨터·스마트폰 사용 정도, 희망 급여</td><td>맞춤도 계산</td></tr>
+            <tr><td class="k">빠른 검색어(사는 지역·찾는 일), 실제 채용공고 검색어, 출처 필터, '마감된 공고도 보기' 선택</td><td>검색 결과와 목록 필터</td></tr>
+            <tr><td class="k">생성된 '한 줄 소개' 문장</td><td>화면에 보여 주고, 사용자가 '복사'를 누를 때만 클립보드에 복사</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul>
+        <li>앱은 브라우저 저장소(<code>localStorage</code>, <code>sessionStorage</code>)와 쿠키를 사용하지 않습니다. 앱을 닫으면 입력값은 모두 사라집니다.</li>
+        <li><strong>'복사' 버튼</strong>(검색어 복사, 소개 문장 복사, 추천 결과 요약 복사)은 사용자가 누른 글자를 기기 클립보드에 넣기만 하며, 클립보드에 든 내용을 읽어 가지 않습니다.</li>
+        <li><strong>앱이 권한을 요청하지 않습니다.</strong> Android 매니페스트에 선언한 권한은 인터넷(<code>INTERNET</code>) 하나뿐이며, 위치·연락처·카메라·사진·마이크 권한이 없습니다.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="s3">
+      <h2 id="s3"><span class="num">3</span>외부 구인 사이트·기관 사이트로 이동할 때</h2>
+      <p>앱은 일자리 종류 추천과 실제 채용공고 목록을 <strong>앱 안에서</strong> 보여 주고, 지원·검색은 아래 버튼을 눌렀을 때 해당 사이트로 이어 줍니다. 버튼을 누르면 그 사이트가 <strong>새 창(외부 브라우저 또는 기기의 Custom Tab)</strong> 으로 열리며, 이때 아래 정보가 그 사이트의 주소(URL 검색어)에 담겨 전달됩니다.</p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col">버튼</th><th scope="col">열리는 곳</th><th scope="col">함께 전달되는 정보</th></tr></thead>
+          <tbody>
+            <tr><td class="k">사람인에서 찾기 / 잡코리아에서 찾기 / 알바몬에서 찾기 (빠른 검색)</td><td>사람인·잡코리아·알바몬 검색 결과</td><td>사용자가 입력한 <strong>사는 지역 + 찾는 일</strong>(검색어)</td></tr>
+            <tr><td class="k">사람인에서 찾기 / 잡코리아에서 찾기 / 알바몬에서 찾기 (추천 카드)</td><td>사람인·잡코리아·알바몬 검색 결과</td><td>고른 <strong>지역 + 일자리 종류 검색어</strong> (예: <code>부산 동래구 경비원</code>)</td></tr>
+            <tr><td class="k">노인일자리여기 열기 / 고용24 열기 / 나라일터 열기 / 알바천국 열기</td><td>각 기관·서비스 공식 첫 화면</td><td>없음</td></tr>
+            <tr><td class="k">우리 지역 공공일자리 검색</td><td>사람인 검색 결과</td><td>고른 <strong>지역 + <code>공공일자리</code></strong> 검색어</td></tr>
+            <tr><td class="k">원문 공고 보러 가기 / 기관 사이트 열기</td><td>채용공고 원문 또는 기관 첫 화면</td><td>없음 (앱에 들어 있는 공고 주소로 이동)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul>
+        <li>검색어에는 사용자가 입력·선택한 지역과 직종만 담기며, 이름·전화번호·계정 정보는 담기지 않습니다.</li>
+        <li>이동한 사이트에서의 정보 처리(접속 기록, 검색 기록, 지원서 작성 등)는 <strong>그 사이트의 개인정보처리방침과 이용약관</strong>을 따릅니다. 개발자는 그 사이트가 받는 정보를 보관하거나 이용하지 않습니다.</li>
+        <li>앱은 채용 알선·대행을 하지 않으며, 지원·계약은 사용자와 해당 기관·회사 사이에서 이뤄집니다.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="s4">
+      <h2 id="s4"><span class="num">4</span>앱이 불러오는 외부 서비스</h2>
+      <p>앱 화면 자체를 열기 위해 아래 서비스에 접속합니다. 이 과정에서 접속 IP·브라우저 정보 같은 웹 요청 정보가 해당 서비스에 전달될 수 있으며, 개발자는 이를 따로 저장하지 않습니다.</p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col">서비스</th><th scope="col">하는 일</th><th scope="col">운영 주체 방침</th></tr></thead>
+          <tbody>
+            <tr><td class="k">GitHub Pages</td><td>앱 화면 파일(HTML·아이콘) 내려받기</td><td><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener" target="_blank">docs.github.com · GitHub 개인정보보호 진술</a></td></tr>
+            <tr><td class="k">jsDelivr CDN</td><td>한글 글꼴(Pretendard) 파일 내려받기</td><td><a href="https://www.jsdelivr.com/privacy-policy" rel="noopener" target="_blank">jsdelivr.com/privacy-policy</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul>
+        <li>위 서비스 외에 앱이 스스로 요청하는 서버가 없습니다. 광고·분석·오류 수집 도구가 없습니다.</li>
+        <li>공고를 검색하거나 필터를 바꿀 때 서버로 보내는 요청은 없습니다(모든 계산은 기기 안에서 이뤄집니다).</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="s5">
+      <h2 id="s5"><span class="num">5</span>공고 데이터의 출처</h2>
+      <ul>
+        <li>앱에 실린 실제 채용공고 <strong>680건</strong>은 공공데이터포털에서 받아 <strong>2026-12-25 기준</strong>으로 앱 파일에 담아 둔 공개 자료입니다(나라일터 공공채용, 공공기관 채용(잡알리오), 노인일자리 구인·모집공고). 공고에는 개인정보가 들어 있지 않습니다.</li>
+        <li>일자리 종류 30가지 소개 문장과 '한 줄 소개' 문장 틀은 앱에 내장된 일반 정보이며, 사용자가 고른 조건으로 기기 안에서 만들어집니다.</li>
+        <li>공고의 급여·근무 조건·마감일은 바뀔 수 있으므로 지원 전에 꼭 원문에서 다시 확인해야 합니다.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="s6">
+      <h2 id="s6"><span class="num">6</span>광고·분석·제3자 제공</h2>
+      <ul>
+        <li>광고 SDK, 맞춤 광고, 이용 통계(Google Analytics 등), 오류 수집 도구, 기기 식별자 수집이 <strong>없습니다</strong>.</li>
+        <li>개인정보를 제3자에게 판매·임대·제공하지 않습니다.</li>
+        <li>인앱 결제·구독이 없습니다. 추후 제휴 링크 같은 수익화를 넣게 되면 그 사실과 대가 관계를 앱과 스토어 설명에 밝힙니다.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="s7">
+      <h2 id="s7"><span class="num">7</span>보관 기간과 삭제 방법</h2>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col">대상</th><th scope="col">보관</th><th scope="col">지우는 방법</th></tr></thead>
+          <tbody>
+            <tr><td class="k">입력한 조건·검색어·한 줄 소개</td><td>보관하지 않음 (앱을 닫으면 사라짐)</td><td>따로 할 일 없음</td></tr>
+            <tr><td class="k">기기 안 웹 캐시·글꼴 캐시</td><td>브라우저 기본 설정에 따름</td><td>Android 설정 → 앱 → <strong>우리동네 일자리 찾기</strong> → 저장공간 → <strong>데이터 삭제</strong> (또는 앱 삭제)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note">개발자가 보관하는 서버 데이터가 없으므로, 개발자에게 따로 삭제를 요청할 데이터가 없습니다. 다만 개인정보와 관련한 문의는 언제든 <a href="mailto:thinkroadsong@gmail.com">thinkroadsong@gmail.com</a> 으로 보내 주세요.</div>
+    </section>
+
+    <section class="card" aria-labelledby="s8">
+      <h2 id="s8"><span class="num">8</span>아동의 개인정보</h2>
+      <p>이 앱은 아동을 주 대상으로 하지 않으며, 아동의 개인정보를 수집하지 않습니다. 누구든 회원가입 없이 사용할 수 있고, 앱은 개인정보를 요구하지 않습니다. 만 18세 미만 청소년이 일자리를 찾을 때는 보호자 동의 등 관련 법령과 공고의 청소년 가능 여부를 확인하라는 안내가 앱 안에 있습니다.</p>
+    </section>
+
+    <section class="card" aria-labelledby="s9">
+      <h2 id="s9"><span class="num">9</span>방침의 변경</h2>
+      <p>앱 기능이나 이용하는 서비스가 바뀌어 이 방침의 내용이 달라지면, 이 페이지에 변경 내용과 시행일을 적어 앱에서 확인할 수 있게 합니다. 중요한 변경은 시행일 최소 7일 전에 이 페이지에 미리 알립니다.</p>
+    </section>
+
+    <section class="card" aria-labelledby="s10">
+      <h2 id="s10"><span class="num">10</span>문의</h2>
+      <ul>
+        <li>개발자: 송명종 (Google Play 개발자명 <code>SongMJ</code>)</li>
+        <li>이메일: <a class="contact" href="mailto:thinkroadsong@gmail.com">thinkroadsong@gmail.com</a></li>
+      </ul>
+      <p>이 방침은 2026년 12월 26일부터 시행합니다.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div><span class="brand">우리동네 일자리 찾기</span> — 사는 지역과 해 본 일로 찾는 지역·공공 일자리</div>
+    <div>© 2026 송명종 (SongMJ) · 문의 thinkroadsong@gmail.com</div>
+  </footer>
+</div>
+</body>
+</html>
